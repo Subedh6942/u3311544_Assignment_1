@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Pet Feeder System" id="pet-feeder">
+    <mxGraphModel dx="1180" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- User Settings -->
+        <mxCell id="user" value="User Settings (Schedule &amp; Portions)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- RTC -->
+        <mxCell id="rtc" value="Real-Time Clock" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Food Bin Sensor -->
+        <mxCell id="bin" value="Food Bin Level Sensor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Controller -->
+        <mxCell id="controller" value="Controller (Feeder Logic)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="170" width="240" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Alerts -->
+        <mxCell id="alerts" value="Alert Module (LED/Buzzer/App)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Servo -->
+        <mxCell id="servo" value="Servo Motor (Dispenser)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="180" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Bowl -->
+        <mxCell id="bowl" value="Bowl + Weight/IR Sensor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="280" width="220" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Connections -->
+        <mxCell id="edge1" edge="1" parent="1" source="user" target="controller"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="rtc" target="controller"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="bin" target="controller"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="edge4" edge="1" parent="1" source="controller" target="alerts"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="controller" target="servo"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="servo" target="bowl"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="bowl" target="controller"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
